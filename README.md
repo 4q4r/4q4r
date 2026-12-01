@@ -25,8 +25,8 @@
 <!-- PROJECTS:START — generated from all current public repositories; edit config/projects.json, not this block. -->
 
 <table width="100%" border="0" cellpadding="14" cellspacing="8">
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/p2p-utility"><b>⌘ p2p-utility</b></a><br><sub>FastAPI-based application that provides functionalities for command execution, filesystem access, and video streaming</sub><br><sub>◉ Python　★ 1　⑂ 1</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/arti-docker"><b>⌘ arti-docker</b></a><br><sub>🐳 Production-ready Docker image for Arti (Rust Tor client). Fully static binary, distroless runtime, non-root, multi-arch (amd64/arm64). Auto-updated from upstream releases.</sub><br><sub>◉ Dockerfile　★ 0　⑂ 0</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Telegram-AntiPublic"><b>⌘ Telegram-AntiPublic</b></a><br><sub>mail:pass антипаблик в Telegram</sub><br><sub>◉ Python　★ 1　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/AutoSeller"><b>⌘ AutoSeller</b></a><br><sub>ArchiSteamFarm plugin that auto-sells Steam Community Market drops for bots whose 2FA is managed by ASF.</sub><br><sub>◉ C#　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/TG-Chats-Parser"><b>⌘ TG-Chats-Parser</b></a><br><sub>Парсер чатов Telegram</sub><br><sub>◉ Python　★ 0　⑂ 1</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/hhauto"><b>⌘ hhauto</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Steam-Guard-Telegram"><b>⌘ Steam-Guard-Telegram</b></a><br><sub>Код Steam Guard прямо в телеграм</sub><br><sub>◉ JavaScript　★ 1　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/Secret-Santa-Hackaton"><b>⌘ Secret-Santa-Hackaton</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ —　★ 3　⑂ 0</sub></td></tr>
 </table>
 
 <sub>Randomly refreshed from the current public repository list · excludes are editable in <code>config/projects.json</code>.</sub>
