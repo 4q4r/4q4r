@@ -1,8 +1,8 @@
 {
   "names": [
-    "4q4r/p2p-utility",
-    "4q4r/assay",
-    "4q4r/Ferrite",
-    "4q4r/cindex"
+    "4q4r/arti-docker",
+    "4q4r/hhauto",
+    "4q4r/wauploader",
+    "4q4r/ooni-cli-docker"
   ]
 }
