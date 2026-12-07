@@ -25,8 +25,8 @@
 <!-- PROJECTS:START — generated from all current public repositories; edit config/projects.json, not this block. -->
 
 <table width="100%" border="0" cellpadding="14" cellspacing="8">
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Steam-account-checker"><b>⌘ Steam-account-checker</b></a><br><sub>Чекер аккаунтов Steam с автоматическим парсингом HTTP-прокси, многопоточный и быстрый</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/hhauto"><b>⌘ hhauto</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/homebrew-tap"><b>⌘ homebrew-tap</b></a><br><sub>Homebrew tap for anicli-go</sub><br><sub>◉ Ruby　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/cindex"><b>⌘ cindex</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/NER-Model-for-Company-Names-GOST-and-Product-Names-Detect"><b>⌘ NER-Model-for-Company-Names-GOST-and-Product-Names-Detect</b></a><br><sub>Модель NER для определения названий компаний, стандартов госта и названий товаров с точностью 97%</sub><br><sub>◉ HTML　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/Python-FileSharing"><b>⌘ Python-FileSharing</b></a><br><sub>Простой API файлообменник на Flask</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Secret-Santa-Hackaton"><b>⌘ Secret-Santa-Hackaton</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ —　★ 3　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/Cyber-Garden-2024"><b>⌘ Cyber-Garden-2024</b></a><br><sub>Решение по кейсу Dimeco</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td></tr>
 </table>
 
 <sub>Randomly refreshed from the current public repository list · excludes are editable in <code>config/projects.json</code>.</sub>
