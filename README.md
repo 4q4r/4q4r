@@ -25,8 +25,8 @@
 <!-- PROJECTS:START — generated from all current public repositories; edit config/projects.json, not this block. -->
 
 <table width="100%" border="0" cellpadding="14" cellspacing="8">
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Telegram-API-Parser"><b>⌘ Telegram-API-Parser</b></a><br><sub>Parser that gets CPM, CPV and ER metrics for N days selected in the parse request</sub><br><sub>◉ Python　★ 2　⑂ 1</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/Sea_Battle"><b>⌘ Sea_Battle</b></a><br><sub>Игра &quot;Морской бой&quot; на Python и ничего лишнего</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/anicli-go"><b>⌘ anicli-go</b></a><br><sub>Go TUI anime media center — 30 live sources scripted in Lua, mpv playback, torrent engine (anacrolix), Shikimori + MAL sync, seasonal calendar, Discord RPC</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/Nord-Checker"><b>⌘ Nord-Checker</b></a><br><sub>Чекер Nord VPN с автопарсингом прокси</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/Steam-account-checker"><b>⌘ Steam-account-checker</b></a><br><sub>Чекер аккаунтов Steam с автоматическим парсингом HTTP-прокси, многопоточный и быстрый</sub><br><sub>◉ Python　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/hhauto"><b>⌘ hhauto</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/4q4r/homebrew-tap"><b>⌘ homebrew-tap</b></a><br><sub>Homebrew tap for anicli-go</sub><br><sub>◉ Ruby　★ 0　⑂ 0</sub></td><td width="50%" valign="top"><a href="https://github.com/4q4r/cindex"><b>⌘ cindex</b></a><br><sub>A public repository by 4q4r.</sub><br><sub>◉ Go　★ 0　⑂ 0</sub></td></tr>
 </table>
 
 <sub>Randomly refreshed from the current public repository list · excludes are editable in <code>config/projects.json</code>.</sub>
